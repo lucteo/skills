@@ -1,0 +1,3 @@
+interface:
+  display_name: "C++ Reasonable Doc"
+  short_description: "Write and review C++ API contracts in documentation"
